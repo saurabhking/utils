@@ -1,0 +1,16 @@
+<ADI3 xmlns="http://www.cablelabs.com/namespaces/metadata/xsd/core/1" xmlns:terms="http://www.cablelabs.com/namespaces/metadata/xsd/terms/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Asset creationDateTime="2018-06-18T00:00:00Z" eTag="eb9f78ca405c1801d770ba17433458b8" endDateTime="2019-07-09T14:59:48Z" internalVersionNum="0" providerVersionNum="2" startDateTime="2018-11-07T14:59:48Z" uriId="telemundo.com/Terms/NBCU0374295000870014" xsi:type="terms:TermsType">
+    <AlternateId identifierSystem="VOD1.1">vod://telemundo.com/NBCU0374295000870014</AlternateId>
+    <terms:BillingGracePeriod>PT0S</terms:BillingGracePeriod>
+    <terms:UsagePeriod>P00DT24H00M</terms:UsagePeriod>
+    <terms:SuggestedPrice currency="USD">4.99</terms:SuggestedPrice>
+    <terms:DistributorRoyaltyInfo>
+      <terms:RoyaltyPercent>0.0</terms:RoyaltyPercent>
+      <terms:RoyaltyMinimum currency="USD">0.0</terms:RoyaltyMinimum>
+    </terms:DistributorRoyaltyInfo>
+    <terms:StudioRoyaltyInfo>
+      <terms:OrganizationName>NBC Universal</terms:OrganizationName>
+    </terms:StudioRoyaltyInfo>
+    <terms:IsResumeEnabled>true</terms:IsResumeEnabled>
+  </Asset>
+</ADI3>

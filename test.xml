@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ADI3 xmlns="http://www.cablelabs.com/namespaces/metadata/xsd/core/1" xmlns:ad="urn:cablelabs:md:xsd:ad:3.0" xmlns:adid="http://www.ad-id.org/schemas/adid/2.0" xmlns:content="http://www.cablelabs.com/namespaces/metadata/xsd/content/1" xmlns:core="http://www.cablelabs.com/namespaces/metadata/xsd/core/1" xmlns:ericsson="http://www.ericsson.com/namespaces/metadata/xsd/COD/1" xmlns:offer="http://www.cablelabs.com/namespaces/metadata/xsd/offer/1" xmlns:signaling="urn:cablelabs:md:xsd:signaling:3.0" xmlns:terms="http://www.cablelabs.com/namespaces/metadata/xsd/terms/1" xmlns:title="http://www.cablelabs.com/namespaces/metadata/xsd/title/1" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ericsson.com/namespaces/metadata/xsd/COD/1 Ericsson-I01.xsd">
+  <Asset creationDateTime="2020-09-17T00:00:00Z" eTag="e92187ec40edad2b2a1ec652bc19f6e1" endDateTime="2022-08-24T21:49:16Z" internalVersionNum="1" providerVersionNum="1" startDateTime="2020-09-22T21:49:16Z" uriId="indemand.com/Offer/INPK0920204000808431" xsi:type="offer:OfferType">
+    <core:AlternateId identifierSystem="VOD1.1">vod://indemand.com/INPK0920204000808431</core:AlternateId>
+    <core:AssetName deprecated="true">TheWaterboyHD</core:AssetName>
+    <core:Product deprecated="true">MHD</core:Product>
+    <core:Provider deprecated="true">673</core:Provider>
+    <core:Description deprecated="true">INPK0920204000808431</core:Description>
+    <core:Ext>
+      <ericsson:OfferExt>
+        <ericsson:BusinessClass>EBC_Managed</ericsson:BusinessClass>
+        <ericsson:BusinessClass>EBC_Unmanaged</ericsson:BusinessClass>
+      </ericsson:OfferExt>
+    </core:Ext>
+    <offer:Presentation>
+      <offer:CategoryRef uriId="indemand.com/Category/Movies/All%20-%20by%20Category/Comedy"/>
+      <offer:DisplayAsNew>P7D</offer:DisplayAsNew>
+      <offer:DisplayAsLastChance>P7D</offer:DisplayAsLastChance>
+    </offer:Presentation>
+    <offer:Presentation>
+      <offer:CategoryRef uriId="indemand.com/Category/Movies/HD%20Movies"/>
+      <offer:DisplayAsNew>P7D</offer:DisplayAsNew>
+      <offer:DisplayAsLastChance>P7D</offer:DisplayAsLastChance>
+    </offer:Presentation>
+    <offer:Presentation>
+      <offer:CategoryRef uriId="indemand.com/Category/Movies/All%20-%20by%20Title"/>
+      <offer:DisplayAsNew>P7D</offer:DisplayAsNew>
+      <offer:DisplayAsLastChance>P7D</offer:DisplayAsLastChance>
+    </offer:Presentation>
+    <offer:PromotionalContentGroupRef uriId="indemand.com/ContentGroup/INTL0920204000808431"/>
+    <offer:ProviderContentTier>INDEMAND_HD_CDN</offer:ProviderContentTier>
+    <offer:SourceMetadataSpecVersion deprecated="true">CableLabsVOD1.1</offer:SourceMetadataSpecVersion>
+    <offer:BillingId>35XJU</offer:BillingId>
+    <offer:TermsRef uriId="indemand.com/Terms/INTL0920204000808431"/>
+    <offer:ContentGroupRef uriId="indemand.com/ContentGroup/INTL0920204000808431"/>
+  </Asset>
+  <Asset creationDateTime="2020-09-17T00:00:00Z" eTag="f34f36854fa9fd46e6924b48b547d8bb" endDateTime="2022-08-24T21:49:16Z" internalVersionNum="1" providerVersionNum="1" startDateTime="2020-09-22T21:49:16Z" uriId="indemand.com/Title/INTL0920204000808431" xsi:type="title:TitleType">
+    <core:AlternateId identifierSystem="VOD1.1">vod://indemand.com/INTL0920204000808431</core:AlternateId>
+    <core:ProviderQAContact>Deluxe Digital Distribution</core:ProviderQAContact>
+    <core:AssetName deprecated="true">TheWaterboyHDTitle</core:AssetName>
+    <core:Product deprecated="true">MHD</core:Product>
+    <core:Provider deprecated="true">673</core:Provider>
+    <core:Description deprecated="true">INPK0920204000808431</core:Description>
+    <core:Ext>
+      <ericsson:TitleExt>
+        <ericsson:StartTime>2020-09-22T21:49:16</ericsson:StartTime>
+      </ericsson:TitleExt>
+      <App_Data App="MHD" Name="Platform_SVOD" Value="Y"/>
+      <App_Data App="MHD" Name="Spectrum_Original" Value="N"/>
+    </core:Ext>
+    <title:LocalizableTitle>
+      <title:TitleSortName>Waterboy HD</title:TitleSortName>
+      <title:TitleBrief>The Waterboy HD</title:TitleBrief>
+      <title:TitleMedium>The Waterboy HD</title:TitleMedium>
+      <title:TitleLong>The Waterboy HD</title:TitleLong>
+      <title:SummaryShort>HD Version. Oddball mama's boy from the bayous of Louisiana, Bobby Boucher, never wanted anything more than to quench the thirst of the dehydrated athletes who treat him like dirt.</title:SummaryShort>
+      <title:SummaryMedium>HD Version. Oddball mama's boy from the bayous of Louisiana, Bobby Boucher, never wanted anything more than to quench the thirst of the dehydrated athletes who treat him like dirt.</title:SummaryMedium>
+      <title:SummaryLong>The Waterboy HD (1998): HD Version. Oddball mama's boy from the bayous of Louisiana, Bobby Boucher, never wanted anything more than to quench the thirst of the dehydrated athletes who treat him like dirt. Adam Sandler, Kathy Bates.</title:SummaryLong>
+      <title:StudioDisplay>Buena Vista Television PPV</title:StudioDisplay>
+    </title:LocalizableTitle>
+    <title:Rating>PG-13</title:Rating>
+    <title:IsClosedCaptioning>true</title:IsClosedCaptioning>
+    <title:DisplayRunTime>01:30</title:DisplayRunTime>
+    <title:Year>1998</title:Year>
+    <title:Genre>comedy</title:Genre>
+    <title:ShowType>private:UNKNOWN</title:ShowType>
+    <title:BoxOffice>162</title:BoxOffice>
+  </Asset>
+  <Asset creationDateTime="2020-09-17T00:00:00Z" eTag="f34f36854fa9fd46e6924b48b547d8bb" endDateTime="2022-08-24T21:49:16Z" internalVersionNum="1" providerVersionNum="1" startDateTime="2020-09-22T21:49:16Z" uriId="indemand.com/ContentGroup/INTL0920204000808431" xsi:type="offer:ContentGroupType">
+    <core:AlternateId identifierSystem="VOD1.1">vod://indemand.com/INTL0920204000808431</core:AlternateId>
+    <offer:TitleRef uriId="indemand.com/Title/INTL0920204000808431"/>
+    <offer:MovieRef uriId="indemand.com/Asset/INMV0920204000808431"/>
+    <offer:PreviewRef uriId="indemand.com/Asset/INPR0920204000808431"/>
+  </Asset>
+  <Asset creationDateTime="2020-09-17T00:00:00Z" eTag="f34f36854fa9fd46e6924b48b547d8bb" endDateTime="2022-08-24T21:49:16Z" internalVersionNum="1" providerVersionNum="1" startDateTime="2020-09-22T21:49:16Z" uriId="indemand.com/Terms/INTL0920204000808431" xsi:type="terms:TermsType">
+    <core:AlternateId identifierSystem="VOD1.1">vod://indemand.com/INTL0920204000808431</core:AlternateId>
+    <terms:BillingGracePeriod>PT0S</terms:BillingGracePeriod>
+    <terms:UsagePeriod>P30DT00H00M</terms:UsagePeriod>
+    <terms:SuggestedPrice>3.99</terms:SuggestedPrice>
+    <terms:DistributorRoyaltyInfo>
+      <terms:OrganizationName>IND</terms:OrganizationName>
+      <terms:RoyaltyPercent>0.0</terms:RoyaltyPercent>
+    </terms:DistributorRoyaltyInfo>
+    <terms:StudioRoyaltyInfo>
+      <terms:OrganizationName>Buena Vista Television PPV</terms:OrganizationName>
+    </terms:StudioRoyaltyInfo>
+  </Asset>
+  <Asset eTag="a551e3ee84d8de5d099ede973047b6dd" uriId="indemand.com/Category/Movies/All%20-%20by%20Category/Comedy" xsi:type="offer:CategoryType">
+    <core:Ext>
+      <ericsson:CategoryExt/>
+    </core:Ext>
+    <offer:CategoryPath>Movies/All - by Category/Comedy</offer:CategoryPath>
+  </Asset>
+  <Asset eTag="524a29cb97fa4b2280894c35ef0865fc" uriId="indemand.com/Category/Movies/HD%20Movies" xsi:type="offer:CategoryType">
+    <core:Ext>
+      <ericsson:CategoryExt/>
+    </core:Ext>
+    <offer:CategoryPath>Movies/HD Movies</offer:CategoryPath>
+  </Asset>
+  <Asset eTag="85eefc956d045111764861ba3f5f42b0" uriId="indemand.com/Category/Movies/All%20-%20by%20Title" xsi:type="offer:CategoryType">
+    <core:Ext>
+      <ericsson:CategoryExt/>
+    </core:Ext>
+    <offer:CategoryPath>Movies/All - by Title</offer:CategoryPath>
+  </Asset>
+  <Asset creationDateTime="2020-09-17T00:00:00Z" eTag="f34f36854fa9fd46e6924b48b547d8bb" endDateTime="2022-08-24T21:49:16Z" internalVersionNum="1" providerVersionNum="1" startDateTime="2020-09-22T21:49:16Z" uriId="indemand.com/Asset/INMV0920204000808431" xsi:type="content:MovieType">
+    <core:AlternateId identifierSystem="VOD1.1">vod://indemand.com/INMV0920204000808431</core:AlternateId>
+    <core:AssetName deprecated="true">TheWaterboyHDMovie</core:AssetName>
+    <core:Product deprecated="true">MHD</core:Product>
+    <core:Provider deprecated="true">673</core:Provider>
+    <core:Description deprecated="true">INPK0920204000808431</core:Description>
+    <core:Ext>
+      <ericsson:AudioVideoAssetExt>
+        <ericsson:AVContainer>M2T</ericsson:AVContainer>
+        <ericsson:EquipmentCapabilityProfile>M2T</ericsson:EquipmentCapabilityProfile>
+      </ericsson:AudioVideoAssetExt>
+      <App_Data App="MHD" Name="PlayoutURL" Value="vod://indemand.com!INMV0920204000808431"/>
+    </core:Ext>
+    <content:ContentFileSize>8409345468</content:ContentFileSize>
+    <content:ContentCheckSum>84544175494257664b8f106b4c8d24d4</content:ContentCheckSum>
+    <content:PropagationPriority>5</content:PropagationPriority>
+    <content:AudioType>Dolby 5.1</content:AudioType>
+    <content:Codec>MPEG2</content:Codec>
+    <content:BitRate>12500000</content:BitRate>
+    <content:IsHDContent>true</content:IsHDContent>
+    <content:Language>en</content:Language>
+    <content:SubtitleLanguage>en</content:SubtitleLanguage>
+    <content:CopyControlInfo>
+      <content:IsCopyProtection>false</content:IsCopyProtection>
+    </content:CopyControlInfo>
+  </Asset>
+  <Asset creationDateTime="2020-09-17T00:00:00Z" eTag="f34f36854fa9fd46e6924b48b547d8bb" endDateTime="2022-08-24T21:49:16Z" internalVersionNum="1" providerVersionNum="1" startDateTime="2020-09-22T21:49:16Z" uriId="indemand.com/Asset/INPR0920204000808431" xsi:type="content:PreviewType">
+    <core:AlternateId identifierSystem="VOD1.1">vod://indemand.com/INPR0920204000808431</core:AlternateId>
+    <core:AssetName deprecated="true">TheWaterboyHDPreview</core:AssetName>
+    <core:Product deprecated="true">MHD</core:Product>
+    <core:Provider deprecated="true">673</core:Provider>
+    <core:Description deprecated="true">INPK0920204000808431</core:Description>
+    <core:Ext>
+      <ericsson:AudioVideoAssetExt>
+        <ericsson:AVContainer>M2T</ericsson:AVContainer>
+        <ericsson:EquipmentCapabilityProfile>M2T</ericsson:EquipmentCapabilityProfile>
+      </ericsson:AudioVideoAssetExt>
+      <App_Data App="MHD" Name="PlayoutURL" Value="vod://indemand.com!INPR0920204000808431"/>
+    </core:Ext>
+    <content:ContentFileSize>88495548</content:ContentFileSize>
+    <content:ContentCheckSum>0b53ff4291f32a9905a26a56f276ab81</content:ContentCheckSum>
+    <content:PropagationPriority>5</content:PropagationPriority>
+    <content:AudioType>Dolby 5.1</content:AudioType>
+    <content:Codec>MPEG2</content:Codec>
+    <content:BitRate>12500000</content:BitRate>
+    <content:Duration>PT00H00M56S</content:Duration>
+    <content:IsHDContent>true</content:IsHDContent>
+    <content:Language>en</content:Language>
+    <content:Rating ratingSystem="MPAA">PG-13</content:Rating>
+  </Asset>
+</ADI3>
